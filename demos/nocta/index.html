@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOCTA — Ropa para la noche y el día después</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css" />
+  <link rel="stylesheet" href="../../shared/core.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="ticker"><div data-marquee="0.8">
+    <span>Envío gratis desde 80 €</span><span>✕</span><span>Devoluciones 30 días</span><span>✕</span><span>Nueva colección Invierno 26</span><span>✕</span>
+  </div></div>
+
+  <header class="nav">
+    <nav class="nav__links">
+      <a href="#nuevo" class="roll"><span data-text="Nuevo">Nuevo</span></a>
+      <a href="#lookbook" class="roll"><span data-text="Lookbook">Lookbook</span></a>
+      <a href="#editorial" class="roll"><span data-text="Editorial">Editorial</span></a>
+    </nav>
+    <a href="#" class="nav__logo">NOCTA</a>
+    <button class="cart-btn magnetic" data-cart-open data-cursor="Cesta">Cesta <b data-cart-count>0</b></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <h1 class="hero__title" data-reveal="chars" data-intro="0">NOCTA</h1>
+      <div class="hero__imgs">
+        <figure class="hero__img hero__img--l" data-reveal="img" data-intro="0.2"><img src="img/verde.jpg" alt="" /></figure>
+        <figure class="hero__img hero__img--c" data-reveal="img" data-intro="0.1"><img src="img/hero.jpg" alt="" /></figure>
+        <figure class="hero__img hero__img--r" data-reveal="img" data-intro="0.3"><img src="img/amarillo.jpg" alt="" /></figure>
+      </div>
+      <div class="hero__foot">
+        <span data-intro>Colección<br />Invierno 26</span>
+        <a href="#nuevo" class="c-btn c-btn--solid magnetic" data-intro>Comprar ahora</a>
+        <span data-intro>Diseñado en Barcelona<br />Hecho en Portugal</span>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="shop" id="nuevo">
+      <div class="shop__head">
+        <h2 class="h2" data-reveal="chars">Lo nuevo</h2>
+        <span class="shop__note" data-reveal="fade">Pasa el ratón · elige color · añade</span>
+      </div>
+      <div class="grid" data-products></div>
+    </section>
+
+    <!-- LOOKBOOK: estela de imágenes -->
+    <section class="trail" id="lookbook" data-trail data-cursor="Mueve">
+      <div class="trail__txt">
+        <span>(Lookbook 26)</span>
+        <h2 data-reveal="chars">Muévete</h2>
+        <p>Mueve el ratón por aquí</p>
+      </div>
+    </section>
+
+    <!-- EDITORIAL -->
+    <section class="edit" id="editorial">
+      <div class="edit__sticky">
+        <span class="tag">Editorial · Nº 04</span>
+        <h2 class="h2" data-reveal="words">La ciudad<br />es la<br />pasarela</h2>
+        <p data-reveal="fade">Prendas pensadas para salir a las once y volver con la luz. Tejidos técnicos, cortes amplios y color sin miedo.</p>
+      </div>
+      <div class="edit__imgs">
+        <figure class="c-parallax" data-reveal="img"><img src="img/ciudad.jpg" alt="" data-parallax="0.18" /></figure>
+        <figure class="c-parallax" data-reveal="img"><img src="img/gafas.jpg" alt="" data-parallax="0.18" /></figure>
+        <figure class="c-parallax" data-reveal="img"><img src="img/compras.jpg" alt="" data-parallax="0.18" /></figure>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="news">
+      <h2 class="news__title" data-reveal="chars">−10%</h2>
+      <p data-reveal="fade">en tu primer pedido si te unes al club</p>
+      <form class="news__form" data-news>
+        <input type="email" required placeholder="tu@email.com" />
+        <button type="submit" data-cursor="Unirme">→</button>
+      </form>
+      <span class="news__ok" data-news-ok>Hecho. Revisa tu correo: tu código es <b>NOCTA10</b></span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__big" data-reveal="chars">NOCTA</div>
+    <div class="footer__row"><span>© 2026 Nocta Studio</span><span>Envíos · Devoluciones · Tallas</span><span>Instagram · TikTok</span></div>
+  </footer>
+
+  <!-- CESTA -->
+  <aside class="cart" data-cart aria-label="Cesta">
+    <div class="cart__head"><h3>Tu cesta</h3><button data-cart-close data-cursor="Cerrar">✕</button></div>
+    <ul class="cart__list" data-cart-list></ul>
+    <div class="cart__foot">
+      <div class="cart__total"><span>Total</span><b data-cart-total>0 €</b></div>
+      <button class="c-btn c-btn--solid" data-checkout>Finalizar compra</button>
+      <small>Demo: no se realiza ningún cobro.</small>
+    </div>
+  </aside>
+  <div class="cart-veil" data-cart-close></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../../shared/core.js"></script>
+  <script src="../../shared/badge.js" data-name="NOCTA" data-price="1.190 €"></script>
+  <script src="main.js"></script>
+</body>
+</html>

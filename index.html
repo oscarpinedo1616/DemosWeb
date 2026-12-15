@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OBRA — Webs premium listas para tu negocio</title>
+  <meta name="description" content="Plantillas web con animaciones de nivel premio, adaptadas a tu negocio en 7 días." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css" />
+  <link rel="stylesheet" href="shared/core.css" />
+  <link rel="stylesheet" href="hub.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#" class="nav__logo magnetic">OBRA<sup>®</sup></a>
+    <nav class="nav__links">
+      <a href="#demos" class="roll"><span data-text="Demos">Demos</span></a>
+      <a href="#planes" class="roll"><span data-text="Planes">Planes</span></a>
+      <a href="#proceso" class="roll"><span data-text="Proceso">Proceso</span></a>
+      <a href="#faq" class="roll"><span data-text="FAQ">FAQ</span></a>
+    </nav>
+    <a href="#contacto" class="c-btn c-btn--solid magnetic" data-cursor="Hablemos"><span>Pedir presupuesto</span></a>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <canvas class="hero__gl" data-gl></canvas>
+      <div class="hero__meta">
+        <span data-intro>(Estudio web independiente)</span>
+        <span data-intro><i class="dot"></i> Agenda abierta · 2 huecos este mes</span>
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__row" data-reveal="words" data-intro="0">Webs que</span>
+        <span class="hero__row hero__row--rot" data-intro="0.15">
+          <span class="rot" data-rot>
+            <span>venden</span><span>enamoran</span><span>impresionan</span><span>convierten</span>
+          </span>
+        </span>
+        <span class="hero__row" data-reveal="words" data-intro="0.25">de <em>verdad.</em></span>
+      </h1>
+      <div class="hero__bottom">
+        <p class="hero__lead" data-intro>Demos premium con animaciones de nivel premio, listas para adaptarse a tu marca en <b>7 días</b>. Elige una, la personalizamos y la publicamos.</p>
+        <div class="hero__ctas" data-intro>
+          <a href="#demos" class="c-btn c-btn--solid magnetic">Ver las demos ↓</a>
+          <a href="#planes" class="c-btn magnetic">Precios</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip"><div data-marquee="1">
+      <span>Restaurantes</span><em>✺</em><span>Inmobiliarias</span><em>✺</em><span>Gimnasios</span><em>✺</em><span>Clínicas</span><em>✺</em><span>Moda</span><em>✺</em><span>Hoteles</span><em>✺</em>
+    </div></div>
+
+    <!-- ================= DEMOS ================= -->
+    <section class="demos" id="demos">
+      <div class="demos__head">
+        <div>
+          <span class="eyebrow">(01) — Catálogo</span>
+          <h2 class="h2" data-reveal="words">Elige tu <em>punto de partida</em></h2>
+        </div>
+        <div class="chips" data-filters></div>
+      </div>
+      <div class="demos__grid" data-demos></div>
+    </section>
+
+    <!-- ================= INCLUYE ================= -->
+    <section class="feat">
+      <span class="eyebrow">(02) — Todas incluyen</span>
+      <p class="feat__text" data-reveal="scrub">Lo que hace que una web parezca cara no es el diseño: es cómo se mueve, lo rápido que carga y lo fácil que es contactar contigo.</p>
+      <div class="feat__grid" data-stagger>
+        <div><b>01</b><h3>Animaciones GSAP</h3><p>Transiciones, revelados y scroll con física real.</p></div>
+        <div><b>02</b><h3>Scroll suave</h3><p>Lenis: la sensación premium de las webs de premio.</p></div>
+        <div><b>03</b><h3>Efectos WebGL</h3><p>Shaders e imágenes vivas en las demos que lo usan.</p></div>
+        <div><b>04</b><h3>100% responsive</h3><p>Diseñada para móvil, tablet y pantallas grandes.</p></div>
+        <div><b>05</b><h3>SEO técnico</h3><p>Etiquetas, velocidad y estructura bien hechas.</p></div>
+        <div><b>06</b><h3>Formularios</h3><p>Reservas, contacto o WhatsApp conectados.</p></div>
+        <div><b>07</b><h3>Tus textos y fotos</h3><p>Adaptamos colores, tipografías y contenido.</p></div>
+        <div><b>08</b><h3>Publicación</h3><p>Te ayudamos con dominio, hosting y lanzamiento.</p></div>
+      </div>
+    </section>
+
+    <!-- ================= PLANES ================= -->
+    <section class="plans" id="planes">
+      <div class="plans__head">
+        <span class="eyebrow">(03) — Planes</span>
+        <h2 class="h2" data-reveal="words">Precios <em>claros</em>, sin sorpresas</h2>
+      </div>
+      <div class="plans__grid" data-stagger>
+        <article class="plan">
+          <span class="plan__name">Plantilla</span>
+          <div class="plan__price"><small>desde</small><b data-count="690">0</b><span>€</span></div>
+          <p>Una demo del catálogo adaptada a tu marca.</p>
+          <ul><li>Tus textos, fotos y colores</li><li>Hasta 6 secciones</li><li>Formulario o WhatsApp</li><li>Entrega en 7 días</li></ul>
+          <a href="#contacto" class="c-btn" data-plan="Plantilla">Elegir plan</a>
+        </article>
+        <article class="plan plan--hot">
+          <span class="plan__badge">Recomendado</span>
+          <span class="plan__name">Pro</span>
+          <div class="plan__price"><small>desde</small><b data-count="1290">0</b><span>€</span></div>
+          <p>Todo lo anterior, más funciones a medida.</p>
+          <ul><li>Secciones y páginas extra</li><li>Reservas, tienda o blog</li><li>Textos SEO redactados</li><li>2 rondas de cambios</li></ul>
+          <a href="#contacto" class="c-btn" data-plan="Pro" data-cursor="¡Este!">Elegir plan</a>
+        </article>
+        <article class="plan">
+          <span class="plan__name">A medida</span>
+          <div class="plan__price"><small>desde</small><b data-count="2900">0</b><span>€</span></div>
+          <p>Diseño único desde cero para tu marca.</p>
+          <ul><li>Dirección de arte propia</li><li>Efectos WebGL exclusivos</li><li>Integraciones avanzadas</li><li>Soporte 3 meses</li></ul>
+          <a href="#contacto" class="c-btn" data-plan="A medida">Elegir plan</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROCESO ================= -->
+    <section class="steps" id="proceso">
+      <span class="eyebrow">(04) — Proceso</span>
+      <h2 class="h2" data-reveal="words">De la demo a <em>tu web</em> en una semana</h2>
+      <div class="steps__list">
+        <div class="steps__line"><i data-steps-line></i></div>
+        <div class="step"><b>Día 1</b><h3>Eliges la demo</h3><p>Hablamos 20 minutos de tu negocio y tu objetivo.</p></div>
+        <div class="step"><b>Día 2–4</b><h3>La adaptamos</h3><p>Textos, fotos, colores y secciones a tu medida.</p></div>
+        <div class="step"><b>Día 5–6</b><h3>Revisas y ajustamos</h3><p>Te enseñamos un enlace privado para revisar.</p></div>
+        <div class="step"><b>Día 7</b><h3>¡Publicada!</h3><p>Con tu dominio, lista para recibir clientes.</p></div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="faq" id="faq">
+      <h2 class="h2" data-reveal="words">Preguntas <em>frecuentes</em></h2>
+      <div class="faq__list" data-faq>
+        <details><summary>¿Puedo cambiar los colores y las tipografías?<i></i></summary><div><p>Sí. Cada demo se adapta a tu identidad: paleta, fuentes, logotipo, fotos y textos. La estructura y las animaciones se mantienen.</p></div></details>
+        <details><summary>¿Necesito saber programar para actualizarla?<i></i></summary><div><p>No. Te entregamos la web publicada y, si lo necesitas, te enseñamos a cambiar textos e imágenes o nos encargamos nosotros con un pequeño mantenimiento mensual.</p></div></details>
+        <details><summary>¿Funciona bien en móvil?<i></i></summary><div><p>Totalmente. Todas las demos son responsive y los efectos pesados se simplifican en móviles para que vaya rápida.</p></div></details>
+        <details><summary>¿Qué pasa con el dominio y el hosting?<i></i></summary><div><p>Te ayudamos a contratarlos a tu nombre (suelen costar menos de 10 €/mes) y dejamos todo configurado.</p></div></details>
+        <details><summary>¿Puedo combinar secciones de varias demos?<i></i></summary><div><p>Sí, con el plan Pro. Por ejemplo, el menú en directo de BRUMA con la tienda de NOCTA.</p></div></details>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="contact" id="contacto">
+      <div class="contact__left">
+        <h2 class="contact__title" data-reveal="words">¿Hacemos<br /><em>la tuya?</em></h2>
+        <p data-reveal="fade">Respondemos en menos de 24 h con una propuesta y un presupuesto cerrado.</p>
+        <a class="wa magnetic" data-wa href="#" target="_blank" rel="noopener" data-cursor="WhatsApp">Escríbenos por WhatsApp ↗</a>
+      </div>
+      <form class="form" data-form>
+        <div class="form__row">
+          <label><span>Nombre</span><input name="nombre" required /></label>
+          <label><span>Email</span><input name="email" type="email" required /></label>
+        </div>
+        <label><span>Tu negocio</span><input name="negocio" placeholder="Ej.: restaurante en Valencia" /></label>
+        <div class="form__row">
+          <label><span>Demo</span><select name="demo" data-demo-select><option>Aún no lo sé</option></select></label>
+          <label><span>Plan</span><select name="plan" data-plan-select><option>Plantilla</option><option>Pro</option><option>A medida</option></select></label>
+        </div>
+        <label><span>Cuéntanos</span><textarea name="mensaje" rows="3" placeholder="¿Qué necesitas? ¿Para cuándo?"></textarea></label>
+        <button class="c-btn c-btn--solid" type="submit" data-cursor="Enviar">Enviar solicitud →</button>
+        <p class="form__note" data-form-note></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__big" data-reveal="chars">OBRA</div>
+    <div class="footer__row"><span>© 2026 OBRA Estudio</span><span data-mail>hola@tuestudio.com</span><span>Hecho con GSAP, Lenis y WebGL</span></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="shared/core.js"></script>
+  <script src="hub.js"></script>
+</body>
+</html>

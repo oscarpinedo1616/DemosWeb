@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALTURA — Arquitectura y propiedades singulares</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css" />
+  <link rel="stylesheet" href="../../shared/core.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#" class="nav__logo magnetic">ALTURA</a>
+    <nav class="nav__links">
+      <a href="#propiedades" class="roll"><span data-text="Propiedades">Propiedades</span></a>
+      <a href="#proyecto" class="roll"><span data-text="Proyecto">Proyecto</span></a>
+      <a href="#hipoteca" class="roll"><span data-text="Hipoteca">Hipoteca</span></a>
+    </nav>
+    <a href="#contacto" class="c-btn magnetic"><span>Agendar visita</span></a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__meta">
+        <span data-intro>Arquitectura &amp; Real Estate</span>
+        <span data-intro>Marbella · Madrid · Lisboa</span>
+      </div>
+      <h1 class="hero__title">
+        <span data-reveal="chars" data-intro="0">Vivir</span>
+        <span class="hero__title-row">
+          <span class="hero__pill" data-reveal="img" data-intro="0.25"><img src="img/piscina.jpg" alt="" /></span>
+          <span data-reveal="chars" data-intro="0.15">más alto</span>
+        </span>
+      </h1>
+      <div class="hero__foot">
+        <p data-intro>Diseñamos, construimos y seleccionamos casas que no se parecen a ninguna otra.
+          Cada propiedad, una pieza única.</p>
+        <span class="hero__scroll" data-intro>(Desliza)</span>
+      </div>
+    </section>
+
+    <!-- VENTANA que se expande -->
+    <section class="window">
+      <div class="window__pin">
+        <div class="window__media" data-window>
+          <img src="img/hero.jpg" alt="Villa contemporánea con piscina" data-window-img />
+        </div>
+        <div class="window__info" data-window-info>
+          <span>(01) Villa Horizonte</span>
+          <span>Marbella · 640 m² · 6 hab.</span>
+        </div>
+        <h2 class="window__title" data-window-title>Horizonte</h2>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro">
+      <span class="eyebrow">(02) — Estudio</span>
+      <p class="intro__text" data-reveal="scrub">
+        Más de veinte años levantando arquitectura que dialoga con el paisaje. Luz natural, materiales
+        nobles y espacios pensados para durar varias vidas.
+      </p>
+      <div class="intro__stats" data-stagger>
+        <div><b data-count="148">0</b><span>Propiedades entregadas</span></div>
+        <div><b data-count="22">0</b><span>Años de estudio</span></div>
+        <div><b data-count="4.9" data-suffix="/5">0</b><span>Valoración de clientes</span></div>
+      </div>
+    </section>
+
+    <!-- PROPIEDADES con filtros -->
+    <section class="props" id="propiedades">
+      <div class="props__head">
+        <h2 class="h2" data-reveal="words">Propiedades<br />seleccionadas</h2>
+        <div class="filters" data-filters>
+          <button class="is-active" data-filter="all">Todas <sup>6</sup></button>
+          <button data-filter="venta">Venta <sup>3</sup></button>
+          <button data-filter="alquiler">Alquiler <sup>1</sup></button>
+          <button data-filter="obra">Obra nueva <sup>2</sup></button>
+        </div>
+      </div>
+      <div class="props__grid" data-grid></div>
+    </section>
+
+    <!-- PROYECTO: paneles apilados -->
+    <section class="stack" id="proyecto">
+      <div class="stack__intro">
+        <span class="eyebrow">(03) — Proyecto destacado</span>
+        <h2 class="h2" data-reveal="words">Casa Noche,<br />de la idea a la llave</h2>
+      </div>
+      <article class="panel">
+        <div class="panel__img"><img src="img/noche.jpg" alt="Casa iluminada al anochecer" /></div>
+        <div class="panel__txt"><span>Fase 01</span><h3>Escuchar el terreno</h3><p>Estudio solar, vientos y vistas antes de trazar una sola línea.</p></div>
+      </article>
+      <article class="panel">
+        <div class="panel__img"><img src="img/salon.jpg" alt="Salón diáfano" /></div>
+        <div class="panel__txt"><span>Fase 02</span><h3>Espacios que respiran</h3><p>Plantas abiertas, dobles alturas y luz que entra por donde se la invita.</p></div>
+      </article>
+      <article class="panel">
+        <div class="panel__img"><img src="img/escalera.jpg" alt="Escalera de madera" /></div>
+        <div class="panel__txt"><span>Fase 03</span><h3>El detalle es la obra</h3><p>Carpinterías a medida, piedra local y acabados que envejecen bien.</p></div>
+      </article>
+    </section>
+
+    <!-- CALCULADORA -->
+    <section class="calc" id="hipoteca">
+      <div class="calc__left">
+        <span class="eyebrow">(04) — Financiación</span>
+        <h2 class="h2" data-reveal="words">¿Cuánto pagarías<br />al mes?</h2>
+        <p class="muted" data-reveal="fade">Simulación orientativa a tipo fijo. Nuestro equipo financiero te acompaña en todo el proceso.</p>
+      </div>
+      <div class="calc__box" data-reveal="fade">
+        <label class="range">
+          <span>Precio de la vivienda <b data-out="price"></b></span>
+          <input type="range" min="300000" max="5000000" step="10000" value="1450000" data-in="price" />
+        </label>
+        <label class="range">
+          <span>Entrada <b data-out="down"></b></span>
+          <input type="range" min="10" max="60" step="1" value="30" data-in="down" />
+        </label>
+        <label class="range">
+          <span>Plazo <b data-out="years"></b></span>
+          <input type="range" min="10" max="35" step="1" value="25" data-in="years" />
+        </label>
+        <div class="calc__result">
+          <div><span>Cuota mensual</span><strong data-out="monthly">0 €</strong></div>
+          <div class="calc__bar"><i data-bar-capital></i><i data-bar-interest></i></div>
+          <div class="calc__legend"><span><i></i>Capital <b data-out="capital"></b></span><span><i></i>Intereses <b data-out="interest"></b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="contact__img" data-reveal="img"><img src="img/costa.jpg" alt="" data-parallax="0.12" /></div>
+      <div class="contact__body">
+        <h2 class="contact__title" data-reveal="chars">Visita privada</h2>
+        <form class="form" data-form>
+          <input required placeholder="Nombre" />
+          <input required type="email" placeholder="Email" />
+          <select><option>Comprar</option><option>Alquilar</option><option>Construir con ALTURA</option></select>
+          <button class="c-btn c-btn--solid" type="submit" data-cursor="Enviar">Solicitar visita →</button>
+          <p class="form__ok" data-ok>Gracias. Te llamamos en menos de 24 h.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__big" data-reveal="chars">ALTURA</div>
+    <div class="footer__row"><span>© 2026 Altura Estudio</span><span>hola@altura.es</span><span>+34 600 000 000</span></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../../shared/core.js"></script>
+  <script src="../../shared/badge.js" data-name="ALTURA" data-price="890 €"></script>
+  <script src="main.js"></script>
+</body>
+</html>

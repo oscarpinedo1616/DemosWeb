@@ -1,0 +1,94 @@
+/* =========================================================
+   CORE — estilos base compartidos por todas las demos
+   Cada demo redefine las variables de :root
+   ========================================================= */
+:root {
+  --bg: #0d0d0d;
+  --fg: #f2f0ea;
+  --muted: #8c8a85;
+  --accent: #d7ff3a;
+  --line: color-mix(in srgb, var(--fg) 14%, transparent);
+  --display: "Inter Tight", system-ui, sans-serif;
+  --body: "Inter Tight", system-ui, sans-serif;
+  --pad: clamp(1.25rem, 3vw, 2.75rem);
+  --ease: cubic-bezier(.77, 0, .18, 1);
+  --out: cubic-bezier(.16, 1, .3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); }
+main, section, header, footer { isolation: isolate; }
+body { font-family: var(--body); color: var(--fg); background: var(--bg); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+body.is-loading { overflow: hidden; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+img { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; background: none; border: 0; outline: 0; }
+::selection { background: var(--accent); color: var(--bg); }
+@media (pointer: fine) { body.has-cursor, body.has-cursor a, body.has-cursor button, body.has-cursor label, body.has-cursor [data-cursor] { cursor: none; } }
+
+/* ---------- texto partido ---------- */
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding: .1em 0 .08em; margin: -.1em 0 -.08em; }
+.wi, .c { display: inline-block; will-change: transform; }
+
+/* ---------- cursor ---------- */
+.c-cursor {
+  position: fixed; top: 0; left: 0; z-index: 9990; pointer-events: none;
+  width: 12px; height: 12px; border-radius: 50%; background: var(--fg);
+  mix-blend-mode: difference; display: grid; place-items: center;
+  transform: translate(-50%, -50%);
+  transition: width .45s var(--out), height .45s var(--out), background .3s;
+}
+.c-cursor.is-hover { width: 54px; height: 54px; }
+.c-cursor.is-text { width: 92px; height: 92px; background: var(--accent); mix-blend-mode: normal; }
+.c-cursor span { font-size: .68rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--bg); opacity: 0; transform: scale(.4); transition: .4s var(--out); text-align: center; line-height: 1.1; }
+.c-cursor.is-text span { opacity: 1; transform: scale(1); }
+@media (pointer: coarse) { .c-cursor { display: none; } }
+
+/* ---------- grano ---------- */
+.c-grain {
+  position: fixed; inset: -50%; z-index: 9980; pointer-events: none; opacity: var(--grain, .06);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: c-grain 1s steps(6) infinite;
+}
+@keyframes c-grain { 0%,100% { transform: translate(0,0); } 20% { transform: translate(-5%,3%); } 40% { transform: translate(3%,-4%); } 60% { transform: translate(-2%,5%); } 80% { transform: translate(4%,2%); } }
+
+/* ---------- loader ---------- */
+.c-loader {
+  position: fixed; inset: 0; z-index: 9995; background: var(--loader-bg, var(--fg)); color: var(--loader-fg, var(--bg));
+  display: flex; flex-direction: column; justify-content: space-between; padding: var(--pad);
+}
+.c-loader__top { display: flex; justify-content: space-between; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
+.c-loader__brand { font-family: var(--display); font-size: clamp(3rem, 12vw, 12rem); line-height: .85; letter-spacing: -.03em; }
+.c-loader__bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; }
+.c-loader__count { font-family: var(--display); font-size: clamp(4rem, 14vw, 13rem); line-height: .8; font-variant-numeric: tabular-nums; }
+.c-loader__bar { position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+
+/* ---------- enlaces que ruedan ---------- */
+.roll { display: inline-block; overflow: hidden; vertical-align: top; }
+.roll > span { display: inline-block; position: relative; transition: transform .6s var(--ease); }
+.roll > span::after { content: attr(data-text); position: absolute; left: 0; top: 100%; }
+.roll:hover > span { transform: translateY(-100%); }
+
+/* ---------- botón con relleno ---------- */
+.c-btn {
+  position: relative; display: inline-flex; align-items: center; gap: .6rem; overflow: hidden; isolation: isolate;
+  padding: .9rem 1.6rem; border-radius: 999px; border: 1px solid currentColor; font-size: .92rem; white-space: nowrap;
+}
+.c-btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--btn-fill, var(--fg)); border-radius: 50%;
+  transform: translateY(130%) scale(1.4); transition: transform .6s var(--ease), border-radius .6s var(--ease);
+}
+.c-btn:hover::before { transform: translateY(0) scale(1.4); border-radius: 0; }
+.c-btn:hover { color: var(--btn-hover-fg, var(--bg)); border-color: var(--btn-fill, var(--fg)); transition: color .3s .1s; }
+.c-btn--solid { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+/* ---------- marquee ---------- */
+[data-marquee] { display: flex; width: max-content; white-space: nowrap; will-change: transform; }
+
+/* ---------- reveal de imágenes ---------- */
+[data-reveal="img"] { overflow: hidden; }
+.c-parallax { overflow: hidden; }
+.c-parallax > img { width: 100%; height: 120%; object-fit: cover; }
+
+@media (prefers-reduced-motion: reduce) { .c-grain { animation: none; } }

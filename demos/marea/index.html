@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAREA — Hotel boutique frente al Atlántico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css" />
+  <link rel="stylesheet" href="../../shared/core.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#" class="nav__logo">Marea</a>
+    <nav class="nav__links">
+      <a href="#suites" class="roll"><span data-text="Suites">Suites</span></a>
+      <a href="#experiencias" class="roll"><span data-text="Experiencias">Experiencias</span></a>
+      <a href="#ahora" class="roll"><span data-text="Ahora">Ahora</span></a>
+    </nav>
+    <a href="#reservar" class="c-btn magnetic"><span>Reservar</span></a>
+  </header>
+
+  <main>
+    <!-- HERO con transición WebGL -->
+    <section class="hero" data-cursor="Siguiente">
+      <canvas class="hero__gl" data-gl></canvas>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <span class="hero__kicker" data-intro>Hotel boutique · Frente al océano</span>
+        <h1 class="hero__title" data-slide-title data-reveal="words" data-intro="0.1">Despierta frente al mar</h1>
+      </div>
+      <div class="hero__ui" data-intro>
+        <div class="hero__count"><b data-slide-n>01</b> / 03</div>
+        <div class="hero__bars" data-bars><i><b></b></i><i><b></b></i><i><b></b></i></div>
+      </div>
+    </section>
+
+    <!-- BUSCADOR -->
+    <section class="search" id="reservar">
+      <form class="search__bar" data-search data-reveal="fade">
+        <label><span>Llegada</span><input type="date" data-in /></label>
+        <label><span>Salida</span><input type="date" data-out /></label>
+        <label><span>Huéspedes</span>
+          <select data-guests><option>1 adulto</option><option selected>2 adultos</option><option>2 adultos + 1 niño</option><option>4 adultos</option></select></label>
+        <button type="submit" class="c-btn c-btn--solid" data-cursor="Buscar">Ver disponibilidad</button>
+      </form>
+      <div class="search__result" data-result></div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro">
+      <p class="intro__text" data-reveal="scrub">
+        Dieciocho habitaciones, una piscina que se confunde con el horizonte y el ritmo lento del Atlántico.
+        Aquí el lujo es no tener prisa.
+      </p>
+    </section>
+
+    <!-- SUITES (pin + transición circular) -->
+    <section class="suites" id="suites">
+      <div class="suites__pin">
+        <div class="suites__media" data-suite-media>
+          <img src="img/suite.jpg" alt="Suite Horizonte" />
+          <img src="img/doble.jpg" alt="Doble Brisa" />
+          <img src="img/luz.jpg" alt="Estudio Luz" />
+          <img src="img/clasica.jpg" alt="Suite Clásica" />
+        </div>
+        <div class="suites__info">
+          <span class="eyebrow">Suites &amp; habitaciones</span>
+          <div class="suites__texts" data-suite-texts>
+            <article><h2>Suite Horizonte</h2><p>48 m² · terraza privada · vistas al mar</p><b>desde 420 €</b></article>
+            <article><h2>Doble Brisa</h2><p>32 m² · balcón · cama king</p><b>desde 260 €</b></article>
+            <article><h2>Estudio Luz</h2><p>36 m² · salón · luz todo el día</p><b>desde 310 €</b></article>
+            <article><h2>Suite Clásica</h2><p>55 m² · chimenea · bañera exenta</p><b>desde 480 €</b></article>
+          </div>
+          <div class="suites__dots" data-suite-dots><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AHORA EN MAREA -->
+    <section class="now" id="ahora">
+      <span class="eyebrow" data-reveal="fade">Ahora mismo en Marea</span>
+      <div class="now__grid" data-stagger>
+        <div class="now__card"><span>Hora local</span><b data-now-time>--:--</b><small>Europa/Madrid</small></div>
+        <div class="now__card"><span>Agua del mar</span><b data-now-sea>--°</b><small>Media del mes</small></div>
+        <div class="now__card now__card--sun"><span>Puesta de sol hoy</span><b data-now-sunset>--:--</b><small data-now-left>…</small></div>
+        <div class="now__card"><span>Marea</span><b data-now-tide>—</b><small>Ciclo aproximado</small></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIAS -->
+    <section class="exp" id="experiencias">
+      <h2 class="h2" data-reveal="words">Días que no<br /><em>caben en una foto</em></h2>
+      <div class="exp__grid">
+        <figure class="exp__item exp__item--a c-parallax" data-reveal="img" data-cursor="Piscina"><img src="img/reflejo.jpg" alt="" data-parallax="0.15" /><figcaption>Piscina infinita</figcaption></figure>
+        <figure class="exp__item exp__item--b c-parallax" data-reveal="img" data-cursor="Cena"><img src="img/noche.jpg" alt="" data-parallax="0.15" /><figcaption>Cenas bajo las estrellas</figcaption></figure>
+        <figure class="exp__item exp__item--c c-parallax" data-reveal="img" data-cursor="Relax"><img src="img/tumbonas.jpg" alt="" data-parallax="0.15" /><figcaption>Club de playa</figcaption></figure>
+        <figure class="exp__item exp__item--d c-parallax" data-reveal="img" data-cursor="Rutas"><img src="img/montana.jpg" alt="" data-parallax="0.15" /><figcaption>Rutas por la sierra</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2 data-reveal="words">El mar<br /><em>te espera</em></h2>
+      <a href="#reservar" class="c-btn c-btn--solid magnetic" data-reveal="fade">Reservar estancia</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer__logo">Marea</span>
+    <div class="footer__row"><span>Bahía de la Luz 11 · Costa Atlántica</span><span>+34 956 000 000</span><span>hola@hotelmarea.es</span></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="../../shared/core.js"></script>
+  <script src="../../shared/badge.js" data-name="MAREA" data-price="990 €"></script>
+  <script src="main.js"></script>
+</body>
+</html>

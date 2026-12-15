@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRUMA — Cocina de fuego en tiempo real · Madrid</title>
+  <meta name="description" content="BRUMA: el restaurante sin carta. Un menú de fuego que cambia cada hora según el producto del día." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div class="loader" data-loader>
+    <div class="loader__row mono">
+      <span>BRUMA®</span>
+      <span>Encendiendo las brasas</span>
+    </div>
+    <div class="loader__stack" data-loader-stack>
+      <img src="img/mesa.jpg" alt="" />
+      <img src="img/salmon.jpg" alt="" />
+      <img src="img/coctel.jpg" alt="" />
+      <img src="img/sushi.jpg" alt="" />
+      <img src="img/postre.jpg" alt="" />
+      <img src="img/carne.jpg" alt="" />
+      <img src="img/chef.jpg" alt="" />
+    </div>
+    <div class="loader__row loader__row--bottom">
+      <span class="mono">Madrid · 40.4168° N</span>
+      <span class="loader__count"><span data-count>0</span></span>
+    </div>
+  </div>
+
+  <!-- ================= CURSOR ================= -->
+  <div class="cursor" data-cursor><span data-cursor-label></span></div>
+  <div class="grain"></div>
+
+  <!-- Imagen flotante para la lista de la despensa -->
+  <div class="float-img" data-float>
+    <div class="float-img__inner" data-float-inner></div>
+  </div>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav">
+    <a href="#top" class="nav__logo magnetic">BRUMA<sup>®</sup></a>
+    <nav class="nav__links">
+      <a href="#menu" class="roll"><span data-text="Menú">Menú</span></a>
+      <a href="#experiencia" class="roll"><span data-text="Experiencia">Experiencia</span></a>
+      <a href="#despensa" class="roll"><span data-text="Despensa">Despensa</span></a>
+    </nav>
+    <a href="#reservar" class="btn magnetic" data-cursor-text="Mesa"><span>Reservar mesa</span></a>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO (WebGL) ================= -->
+    <section class="hero">
+      <canvas class="hero__gl" data-hero-gl></canvas>
+      <div class="hero__shade"></div>
+
+      <div class="hero__top">
+        <div class="live mono hero-fade">
+          <i class="live__dot"></i>
+          <span>En directo · <b data-live-clock>--:--</b></span>
+          <span class="live__sep">/</span>
+          <span>Ahora en cocina: <b data-live-dish>—</b></span>
+        </div>
+        <p class="hero__tag hero-fade">Cocina de fuego.<br /><em>Sin carta. Cada hora, un menú distinto.</em></p>
+      </div>
+
+      <h1 class="hero__title" aria-label="Bruma">
+        <span class="split">BRUMA</span>
+      </h1>
+
+      <div class="hero__bottom">
+        <p class="hero__lead hero-fade">
+          Catorce asientos alrededor de una parrilla abierta. El producto llega cada mañana
+          y el menú se escribe mientras cocinamos.
+        </p>
+        <div class="hero__scroll mono hero-fade"><span>Desliza</span><i></i></div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee>
+        <span>Sin carta</span><em>✺</em>
+        <span><i>Fuego vivo</i></span><em>✺</em>
+        <span>Producto a 100 km</span><em>✺</em>
+        <span><i>Menú horario</i></span><em>✺</em>
+        <span>14 asientos</span><em>✺</em>
+      </div>
+    </section>
+
+    <!-- ================= MANIFIESTO ================= -->
+    <section class="manifesto">
+      <span class="label mono">(01) — Manifiesto</span>
+      <p class="manifesto__text" data-scrub-text>
+        No servimos platos, servimos momentos que solo existen una vez. Lo que comes
+        a las ocho no volverá a las nueve: el fuego cambia, el mar cambia, nosotros también.
+      </p>
+      <figure class="manifesto__img manifesto__img--a" data-speed="-0.25"><img src="img/vertido.jpg" alt="Cóctel servido sobre hielo" /></figure>
+      <figure class="manifesto__img manifesto__img--b" data-speed="0.2"><img src="img/corte.jpg" alt="Chef cortando hierbas" /></figure>
+    </section>
+
+    <!-- ================= ZOOM ================= -->
+    <section class="zoom">
+      <div class="zoom__pin">
+        <h2 class="zoom__word zoom__word--l">Sin</h2>
+        <div class="zoom__frame" data-zoom-frame>
+          <img src="img/sala.jpg" alt="Sala del restaurante con luz cálida" data-zoom-img />
+          <div class="zoom__caption">
+            <span class="mono">(02) — La sala</span>
+            <p>La cocina es el escenario.<br /><em>Tú, el primer espectador.</em></p>
+          </div>
+        </div>
+        <h2 class="zoom__word zoom__word--r"><em>rutina</em></h2>
+      </div>
+    </section>
+
+    <!-- ================= MENÚ EN ACTOS (horizontal) ================= -->
+    <section class="acts" id="menu">
+      <div class="acts__pin">
+        <div class="acts__head">
+          <h2 class="acts__title">Menú en <em>siete actos</em></h2>
+          <div class="acts__meta mono">
+            <span>(03) — Esta noche</span>
+            <span><b data-act-index>I</b> / VII</span>
+          </div>
+        </div>
+        <div class="acts__progress"><span data-act-progress></span></div>
+        <div class="acts__track" data-acts-track></div>
+      </div>
+    </section>
+
+    <!-- ================= MOOD ================= -->
+    <section class="mood" id="experiencia">
+      <div class="mood__head">
+        <span class="label mono">(04) — Experiencia</span>
+        <h2 class="mood__title">¿Qué te pide<br /><em>el cuerpo esta noche?</em></h2>
+        <p class="mood__intro">Elige un estado y el equipo adapta el recorrido, los maridajes y hasta la luz de tu asiento.</p>
+      </div>
+
+      <div class="mood__ui">
+        <div class="mood__options" role="tablist" data-mood-options></div>
+
+        <div class="mood__stage">
+          <div class="mood__images" data-mood-images></div>
+          <div class="mood__panel">
+            <span class="mood__name" data-mood-name></span>
+            <ul class="mood__list" data-mood-list></ul>
+            <div class="mood__pair mono">Maridaje · <span data-mood-pair></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DESPENSA (hover con imagen) ================= -->
+    <section class="pantry" id="despensa">
+      <div class="pantry__head">
+        <span class="label mono">(05) — La despensa</span>
+        <h2 class="pantry__title">Gente que <em>madruga</em> por nosotros</h2>
+      </div>
+      <ul class="pantry__list">
+        <li class="pantry__row" data-img="img/ensalada.jpg" data-cursor-text="Huerta">
+          <span class="mono">01</span><h3>Huerta La Vereda</h3><span>Aranjuez</span><span class="mono">47 km</span>
+        </li>
+        <li class="pantry__row" data-img="img/mariscos.jpg" data-cursor-text="Lonja">
+          <span class="mono">02</span><h3>Lonja de Santa Pola</h3><span>Alicante</span><span class="mono">Cada 24 h</span>
+        </li>
+        <li class="pantry__row" data-img="img/cerdo.jpg" data-cursor-text="Dehesa">
+          <span class="mono">03</span><h3>Dehesa Los Robles</h3><span>Salamanca</span><span class="mono">Ibérico</span>
+        </li>
+        <li class="pantry__row" data-img="img/pan.jpg" data-cursor-text="Horno">
+          <span class="mono">04</span><h3>Horno Masa 1924</h3><span>Lavapiés</span><span class="mono">2 km</span>
+        </li>
+        <li class="pantry__row" data-img="img/coctel.jpg" data-cursor-text="Destilería">
+          <span class="mono">05</span><h3>Destilería Sierra Norte</h3><span>Rascafría</span><span class="mono">78 km</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= GALERÍA (columnas a distinta velocidad) ================= -->
+    <section class="gallery" aria-label="Galería">
+      <div class="gallery__col" data-col-speed="-12">
+        <img src="img/barra.jpg" alt="Barra del restaurante" />
+        <img src="img/comensales.jpg" alt="Comensales compartiendo platos" />
+        <img src="img/vertido.jpg" alt="Cóctel" />
+      </div>
+      <div class="gallery__col" data-col-speed="14">
+        <img src="img/emplatado.jpg" alt="Emplatado en la cocina" />
+        <img src="img/mesa.jpg" alt="Mesa servida" />
+        <img src="img/sopa.jpg" alt="Caldo de marisco" />
+      </div>
+      <div class="gallery__col" data-col-speed="-8">
+        <img src="img/sushi.jpg" alt="Pescado crudo" />
+        <img src="img/chef.jpg" alt="Chef terminando un plato" />
+        <img src="img/postre.jpg" alt="Postres con fresas" />
+      </div>
+      <h2 class="gallery__title">Ocurre<br /><em>una sola vez</em></h2>
+    </section>
+
+    <!-- ================= CIFRAS ================= -->
+    <section class="stats">
+      <div class="stat"><b data-num="14">0</b><span>Asientos frente al fuego</span></div>
+      <div class="stat"><b data-num="7">0</b><span>Actos por noche</span></div>
+      <div class="stat"><b data-num="365">0</b><span>Menús distintos al año</span></div>
+    </section>
+
+    <!-- ================= RESERVA ================= -->
+    <section class="reserve" id="reservar">
+      <div class="reserve__head">
+        <span class="label mono">(06) — Reservar</span>
+        <h2 class="reserve__title">Tu asiento<br /><em>frente al fuego</em></h2>
+        <p>Abrimos de miércoles a domingo. Menú de siete actos: 95 €. Maridaje: 55 €.</p>
+      </div>
+
+      <form class="reserve__form" data-reserve>
+        <fieldset>
+          <legend class="mono">Día</legend>
+          <div class="chips" data-days></div>
+        </fieldset>
+        <fieldset>
+          <legend class="mono">Hora</legend>
+          <div class="chips" data-times></div>
+        </fieldset>
+        <fieldset class="reserve__people">
+          <legend class="mono">Comensales</legend>
+          <div class="stepper">
+            <button type="button" data-step="-1" aria-label="Menos">−</button>
+            <output data-people>2</output>
+            <button type="button" data-step="1" aria-label="Más">+</button>
+          </div>
+        </fieldset>
+        <button class="reserve__submit" type="submit" data-cursor-text="¡Vamos!">
+          <span class="reserve__submit-text">Confirmar reserva</span>
+          <span class="reserve__submit-fill"></span>
+        </button>
+
+        <div class="ticket" data-ticket aria-live="polite">
+          <span class="mono">Reserva provisional</span>
+          <b class="ticket__code" data-ticket-code></b>
+          <p data-ticket-text></p>
+          <small class="mono">Demo · conecta aquí tu sistema de reservas</small>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <span class="mono">Dónde</span>
+        <p>Calle del Humo 14<br />28012 Madrid</p>
+      </div>
+      <div>
+        <span class="mono">Cuándo</span>
+        <p>Mié — Dom<br />13:30 — 16:00 · 19:00 — 23:30</p>
+      </div>
+      <div>
+        <span class="mono">Síguenos</span>
+        <p class="footer__social">
+          <a href="#" class="roll"><span data-text="Instagram">Instagram</span></a>
+          <a href="#" class="roll"><span data-text="TikTok">TikTok</span></a>
+        </p>
+      </div>
+      <div>
+        <span class="mono">Hora en Madrid</span>
+        <p data-clock>--:--</p>
+      </div>
+    </div>
+    <h2 class="footer__big" data-footer-word aria-label="Bruma">BRUMA</h2>
+    <div class="footer__legal mono"><span>© 2026 Bruma</span><span>Hecho con fuego lento</span></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="../../shared/badge.js" data-name="BRUMA" data-price="890 €"></script>
+  <script src="main.js"></script>
+</body>
+</html>

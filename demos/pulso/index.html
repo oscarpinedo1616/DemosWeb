@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PULSO — Club de entrenamiento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css" />
+  <link rel="stylesheet" href="../../shared/core.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#" class="nav__logo magnetic">PULSO<i>●</i></a>
+    <nav class="nav__links">
+      <a href="#disciplinas" class="roll"><span data-text="Disciplinas">Disciplinas</span></a>
+      <a href="#horario" class="roll"><span data-text="Horario">Horario</span></a>
+      <a href="#planes" class="roll"><span data-text="Planes">Planes</span></a>
+    </nav>
+    <a href="#planes" class="c-btn c-btn--solid magnetic" data-cursor="Gratis"><span>Prueba gratis</span></a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg" data-intro><img src="img/hero.jpg" alt="" data-hero-img /></div>
+      <div class="hero__lines">
+        <h1 class="hero__line" data-line="-1"><span data-reveal="chars" data-intro="0">Entrena</span></h1>
+        <h1 class="hero__line hero__line--outline" data-line="1"><span data-reveal="chars" data-intro="0.1">sin miedo</span></h1>
+        <h1 class="hero__line" data-line="-1"><span data-reveal="chars" data-intro="0.2">a fallar</span></h1>
+      </div>
+      <div class="hero__bottom">
+        <div class="live" data-intro>
+          <div class="live__top"><span><i class="live__dot"></i>Aforo ahora</span><b data-aforo>--%</b></div>
+          <div class="live__bar"><span data-aforo-bar></span></div>
+          <small data-aforo-txt>Calculando…</small>
+        </div>
+        <p class="hero__lead" data-intro>Club de entrenamiento en Valencia. Fuerza, boxeo y HIIT con coaches que te conocen por tu nombre.</p>
+      </div>
+    </section>
+
+    <div class="tape"><div data-marquee="1.4">
+      <span>Fuerza</span><b>✦</b><span>Boxeo</span><b>✦</b><span>HIIT</span><b>✦</b><span>Movilidad</span><b>✦</b><span>Core</span><b>✦</b>
+    </div></div>
+
+    <!-- DISCIPLINAS: paneles que se expanden -->
+    <section class="disc" id="disciplinas">
+      <div class="disc__head">
+        <h2 class="h2" data-reveal="chars">Disciplinas</h2>
+        <p data-reveal="fade">Pasa el ratón por cada una. Todas incluidas en tu cuota, sin letra pequeña.</p>
+      </div>
+      <div class="disc__panels" data-stagger>
+        <article class="dp is-open" data-cursor="Fuerza"><img src="img/fuerza.jpg" alt="" /><div class="dp__txt"><span>01</span><h3>Fuerza</h3><p>Barras, discos y técnica. Progresión medida cada semana.</p></div></article>
+        <article class="dp" data-cursor="Boxeo"><img src="img/boxeo.jpg" alt="" /><div class="dp__txt"><span>02</span><h3>Boxeo</h3><p>Saco, manoplas y cardio que no parece cardio.</p></div></article>
+        <article class="dp" data-cursor="HIIT"><img src="img/barra.jpg" alt="" /><div class="dp__txt"><span>03</span><h3>HIIT</h3><p>45 minutos. Pulsómetro en pantalla. Cero excusas.</p></div></article>
+        <article class="dp" data-cursor="Core"><img src="img/core.jpg" alt="" /><div class="dp__txt"><span>04</span><h3>Core</h3><p>Abdomen, espalda y estabilidad para todo lo demás.</p></div></article>
+        <article class="dp" data-cursor="Flow"><img src="img/clase.jpg" alt="" /><div class="dp__txt"><span>05</span><h3>Movilidad</h3><p>Recupera, estira y vuelve más fuerte mañana.</p></div></article>
+      </div>
+    </section>
+
+    <!-- CIFRAS -->
+    <section class="nums">
+      <div><b data-count="1200" data-suffix="+">0</b><span>Socios activos</span></div>
+      <div><b data-count="68">0</b><span>Clases por semana</span></div>
+      <div><b data-count="14">0</b><span>Coaches certificados</span></div>
+      <div><b data-count="24" data-suffix="h">0</b><span>Acceso libre</span></div>
+    </section>
+
+    <!-- HORARIO -->
+    <section class="sched" id="horario">
+      <div class="sched__head">
+        <h2 class="h2" data-reveal="chars">Horario</h2>
+        <div class="days" data-days></div>
+      </div>
+      <ul class="sched__list" data-classes></ul>
+    </section>
+
+    <!-- PLANES -->
+    <section class="plans" id="planes">
+      <div class="plans__head">
+        <h2 class="h2" data-reveal="chars">Elige tu plan</h2>
+        <button class="toggle" data-toggle aria-pressed="false">
+          <span>Mensual</span><i><b></b></i><span>Anual <em>−20%</em></span>
+        </button>
+      </div>
+      <div class="plans__grid" data-stagger>
+        <article class="plan">
+          <h3>Base</h3><p>Sala libre 24 h + 2 clases/semana</p>
+          <div class="plan__price"><b data-price="39">39</b><span>€/mes</span></div>
+          <ul><li>Acceso 24/7</li><li>App de seguimiento</li><li>Evaluación inicial</li></ul>
+          <a href="#cta" class="c-btn">Empezar</a>
+        </article>
+        <article class="plan plan--hot">
+          <span class="plan__badge">Más elegido</span>
+          <h3>Pulso</h3><p>Clases ilimitadas + sala 24 h</p>
+          <div class="plan__price"><b data-price="59">59</b><span>€/mes</span></div>
+          <ul><li>Todo lo de Base</li><li>Clases ilimitadas</li><li>Plan nutricional</li></ul>
+          <a href="#cta" class="c-btn" data-cursor="¡Va!">Empezar</a>
+        </article>
+        <article class="plan">
+          <h3>Élite</h3><p>Coach personal 2×/semana</p>
+          <div class="plan__price"><b data-price="129">129</b><span>€/mes</span></div>
+          <ul><li>Todo lo de Pulso</li><li>8 sesiones 1:1</li><li>Medición mensual</li></ul>
+          <a href="#cta" class="c-btn">Empezar</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA con efecto linterna -->
+    <section class="cta" id="cta" data-cursor="Ilumina">
+      <img class="cta__bw" src="img/bn.jpg" alt="" />
+      <img class="cta__color" src="img/peso.jpg" alt="" data-spot />
+      <div class="cta__txt">
+        <h2 data-reveal="chars">Primera clase</h2>
+        <h2 class="accent" data-reveal="chars">gratis</h2>
+        <a href="#" class="c-btn c-btn--solid magnetic">Reservar ahora →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>PULSO® Club · Av. del Puerto 82, Valencia</span>
+    <span>Abierto 24 h · 365 días</span>
+    <span>@pulso.club</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../../shared/core.js"></script>
+  <script src="../../shared/badge.js" data-name="PULSO" data-price="690 €"></script>
+  <script src="main.js"></script>
+</body>
+</html>
